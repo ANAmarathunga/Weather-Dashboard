@@ -1,0 +1,94 @@
+/* Global Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center the layout and apply the background image */
+body {
+    background-image: url('background_image.avif'); 
+    background-size: cover;                  /* Scale the background image to cover the entire screen */
+    background-position: center;             /* Center the background image */
+    background-repeat: no-repeat;            /* Prevent the background image from repeating */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Weather Dashboard container card */
+.weather-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+h2 {
+    color: #2d3436;
+    margin-bottom: 20px;
+}
+
+/* Layout for the search bar section */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+/* Input field styling */
+#city-input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #dfe6e9;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+#city-input:focus {
+    border-color: #0984e3;
+}
+
+/* Search button styling */
+#search-btn {
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#search-btn:hover {
+    background-color: #74b9ff;
+}
+
+/* Weather details display section */
+.weather-info {
+    background-color: #f5f6fa;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+#city-name {
+    color: #2d3436;
+    margin-bottom: 15px;
+    font-size: 22px;
+    border-bottom: 2px solid #0984e3;
+    padding-bottom: 5px;
+}
+
+.weather-info p {
+    color: #636e72;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
